@@ -1,0 +1,4 @@
+tunnel_url=http://localhost:8080
+sender_email=
+app_password=
+receiver_emails=
